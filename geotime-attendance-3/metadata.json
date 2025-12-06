@@ -1,0 +1,7 @@
+{
+  "name": "GeoTime Attendance",
+  "description": "A GPS-enabled time card application for managing employee attendance, breaks, and location verification with AI insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
